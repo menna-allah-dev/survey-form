@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio feedback — survey form</title>
+  <meta name="description" content="A short sample survey form asking visitors for feedback on a junior front-end developer's portfolio.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <h1 id="title">Portfolio feedback</h1>
+    <p id="description">Six short questions about this site and the work on it. It takes about a minute, and the note under the button explains what happens when you send it.</p>
+
+    <form id="survey-form">
+      <div class="field">
+        <label id="name-label" for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="e.g. Nour Hassan" autocomplete="name" required>
+      </div>
+
+      <div class="field">
+        <label id="email-label" for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+      </div>
+
+      <div class="field">
+        <label id="number-label" for="number">Years working in tech</label>
+        <input id="number" name="years" type="number" placeholder="0" min="0" max="50" step="1" required>
+        <p class="hint">Between 0 and 50. Students can put 0.</p>
+      </div>
+
+      <div class="field">
+        <label for="dropdown">Which best describes you?</label>
+        <select id="dropdown" name="role" required>
+          <option value="" disabled selected>Choose one</option>
+          <option value="recruiter">Recruiter</option>
+          <option value="hiring-manager">Hiring manager</option>
+          <option value="developer">Front-end developer</option>
+          <option value="designer">Designer</option>
+          <option value="student">Student</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Would you recommend this portfolio to someone hiring a junior front-end developer?</legend>
+        <label class="choice">
+          <input type="radio" name="recommend" value="yes" checked>
+          Yes, without hesitating
+        </label>
+        <label class="choice">
+          <input type="radio" name="recommend" value="maybe">
+          Maybe, with a few changes
+        </label>
+        <label class="choice">
+          <input type="radio" name="recommend" value="not-yet">
+          Not yet
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>What should I improve? (choose any)</legend>
+        <label class="choice">
+          <input type="checkbox" name="improve" value="case-studies">
+          Project case studies
+        </label>
+        <label class="choice">
+          <input type="checkbox" name="improve" value="live-demos">
+          More live demos
+        </label>
+        <label class="choice">
+          <input type="checkbox" name="improve" value="code-samples">
+          Code samples on GitHub
+        </label>
+        <label class="choice">
+          <input type="checkbox" name="improve" value="accessibility">
+          Accessibility
+        </label>
+        <label class="choice">
+          <input type="checkbox" name="improve" value="mobile">
+          The mobile layout
+        </label>
+        <label class="choice">
+          <input type="checkbox" name="improve" value="speed">
+          Page speed
+        </label>
+        <label class="choice">
+          <input type="checkbox" name="improve" value="writing">
+          Writing about the work
+        </label>
+      </fieldset>
+
+      <div class="field">
+        <label for="comments">Anything else?</label>
+        <textarea id="comments" name="comments" placeholder="What worked, what did not, what you would look at first."></textarea>
+      </div>
+
+      <button id="submit" type="submit">Send feedback</button>
+      <p id="form-note" class="note" role="status" aria-live="polite">This is a demo form built as a portfolio piece. Nothing you type is sent or stored.</p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

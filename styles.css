@@ -1,0 +1,155 @@
+:root {
+  --ink: #ffffff;
+  --panel: rgba(27, 27, 50, 0.88);
+  --field: #ffffff;
+  --field-ink: #1b1b32;
+  --accent: #2e7d32;
+  --accent-dark: #226126;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px 64px;
+  min-height: 100vh;
+  background-image: linear-gradient(115deg, #3a3a9e, #8888ce);
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+#title {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+#description {
+  margin: 0 auto 28px;
+  max-width: 46ch;
+  text-align: center;
+  font-size: 0.98rem;
+}
+
+#survey-form {
+  background-color: var(--panel);
+  border-radius: 8px;
+  padding: 28px 24px 24px;
+}
+
+.field {
+  margin-bottom: 24px;
+}
+
+label,
+legend {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #b9b9c9;
+  border-radius: 5px;
+  background-color: var(--field);
+  color: var(--field-ink);
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.hint {
+  margin: 6px 0 0;
+  font-size: 0.85rem;
+  color: #d9d9ea;
+}
+
+fieldset {
+  margin: 0 0 24px;
+  padding: 0;
+  border: 0;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  font-weight: 400;
+}
+
+.choice input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+#submit {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 5px;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: var(--accent-dark);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #ffd54f;
+  outline-offset: 2px;
+}
+
+.note {
+  margin: 16px 0 0;
+  font-size: 0.9rem;
+  color: #e6e6f2;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 24px 12px 48px;
+  }
+
+  #title {
+    font-size: 1.6rem;
+  }
+
+  #survey-form {
+    padding: 20px 16px;
+  }
+}
